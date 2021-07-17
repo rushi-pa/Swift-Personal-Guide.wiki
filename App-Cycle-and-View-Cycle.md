@@ -33,3 +33,12 @@ Launching an app into the background
 
 In iOS 13 and later, use UISceneDelegate objects to respond to life-cycle events in a scene-based app. </br>
 In iOS 12 and earlier, use the UIApplicationDelegate object to respond to life-cycle events.</br>
+
+
+
+
+
+
+
+# View Life Cycle
+
