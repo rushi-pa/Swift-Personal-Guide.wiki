@@ -1,5 +1,5 @@
 
-Cycle </br>
+# Cycle </br>
 
 
 ng startup, the UIApplicationMain function sets up several key objects and starts the app running. At the heart of every iOS app is the UIApplication object, whose job is to facilitate the interactions between the system and other objects in the app.
