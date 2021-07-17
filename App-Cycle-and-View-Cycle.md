@@ -1,5 +1,5 @@
 
-# Cycle </br>
+# APP Life Cycle </br>
 
 
 ng startup, the UIApplicationMain function sets up several key objects and starts the app running. At the heart of every iOS app is the UIApplication object, whose job is to facilitate the interactions between the system and other objects in the app.
@@ -28,3 +28,8 @@ Launching an app into the foreground \
 
 Launching an app into the background
 </br>
+
+
+
+In iOS 13 and later, use UISceneDelegate objects to respond to life-cycle events in a scene-based app. </br>
+In iOS 12 and earlier, use the UIApplicationDelegate object to respond to life-cycle events.</br>
